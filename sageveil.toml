@@ -5,7 +5,7 @@
 foreground = "#A8AFA6"
 background = "#0F120F"
 dim_foreground = "#8A928B"
-bright_foreground = "#c3cdc0"
+bright_foreground = "#C3CDC0"
 
 [colors.cursor]
 text = "#0F120F"
@@ -20,7 +20,7 @@ foreground = "#A8AFA6"
 background = "#1D231F"
 
 [colors.search.focused_match]
-foreground = "#876f7f"
+foreground = "#927D8F"
 background = "#262E27"
 
 [colors.selection]
@@ -28,7 +28,7 @@ text = "#A8AFA6"
 background = "#262E27"
 
 [colors.hints.start]
-foreground = "#8A928B"
+foreground = "#927D8F"
 background = "#181D1A"
 
 [colors.hints.end]
@@ -45,30 +45,30 @@ background = "#181D1A"
 
 [colors.normal]
 black = "#0F120F"
-red = "#9A6B6B"
-green = "#90976B"
+red = "#A07868"
+green = "#7F8660"
 yellow = "#A09360"
-blue = "#8A8493"
-magenta = "#876f7f"
-cyan = "#7C9173"
+blue = "#929087"
+magenta = "#927D8F"
+cyan = "#9D8B73"
 white = "#A8AFA6"
 
 [colors.bright]
 black = "#6F7B6F"
-red = "#B08585"
-green = "#959878"
+red = "#B88E7B"
+green = "#838A6B"
 yellow = "#BCAE76"
-blue = "#A39DAC"
-magenta = "#947e8d"
-cyan = "#94A58A"
-white = "#c3cdc0"
+blue = "#ADAAA0"
+magenta = "#998498"
+cyan = "#B8A388"
+white = "#C3CDC0"
 
 [colors.dim]
 black = "#0F120F"
-red = "#9A6B6B"
-green = "#90976B"
+red = "#A07868"
+green = "#7F8660"
 yellow = "#A09360"
-blue = "#8A8493"
-magenta = "#876f7f"
-cyan = "#7C9173"
+blue = "#929087"
+magenta = "#927D8F"
+cyan = "#9D8B73"
 white = "#8A928B"
